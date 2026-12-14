@@ -23,4 +23,4 @@ jobs:
         run: pnpm run dev:prepare
 
       - name: Check Dependencies
-        run: pnpm vitest -r packages/zinkawaii deps.test.ts
+        run: pnpm vitest -r packages/config deps.test.ts
