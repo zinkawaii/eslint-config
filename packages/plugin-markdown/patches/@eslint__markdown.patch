@@ -204,3 +204,32 @@ index fcd77a5..fcfacfd 100644
  import type {
  	LanguageContext,
  	LanguageOptions,
+diff --git a/src/util.js b/src/util.js
+index 314ce67..f00ecd6 100644
+--- a/src/util.js
++++ b/src/util.js
+@@ -7,7 +7,7 @@
+ // Imports
+ //------------------------------------------------------------------------------
+ 
+-import { normalizeIdentifier as micromarkUtilNormalizeIdentifier } from "micromark-util-normalize-identifier";
++export { normalizeIdentifier } from "satorigear";
+ 
+ //-----------------------------------------------------------------------------
+ // Regex Patterns
+@@ -54,15 +54,6 @@ export function frontmatterHasTitle(value, pattern) {
+ 	return false;
+ }
+ 
+-/**
+- * Normalizes a Markdown reference identifier.
+- * @param {string} identifier The identifier to normalize.
+- * @returns {string} The normalized lowercase identifier.
+- */
+-export function normalizeIdentifier(identifier) {
+-	return micromarkUtilNormalizeIdentifier(identifier).toLowerCase();
+-}
+-
+ /**
+  * Replaces all HTML comments with whitespace.
+  * This preserves offsets and locations of characters

@@ -34,8 +34,8 @@
     "@eslint/core": "catalog:",
     "@eslint/plugin-kit": "catalog:",
     "@types/mdast": "catalog:",
+    "@types/unist": "catalog:",
     "github-slugger": "catalog:",
-    "micromark-util-normalize-identifier": "catalog:",
     "satorigear": "catalog:"
   }
 }
